@@ -13,6 +13,8 @@ S = "${UNPACKDIR}/DevIL/DevIL"
 
 inherit cmake
 
+EXTRA_OECMAKE = "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
+
 TARGET_CFLAGS += "-Dpng_set_gray_1_2_4_to_8=png_set_expand_gray_1_2_4_to_8"
 
 SOLIBS = ".so"
